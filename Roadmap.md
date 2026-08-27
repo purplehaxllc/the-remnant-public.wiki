@@ -2,12 +2,6 @@
 
 The Remnant is in active development. We're building in the open.
 
-## Public Roadmap
-
-Track our progress in real time:
-
-**[View the Roadmap](https://purplehaxttv.atlassian.net/jira/discovery/share/views/bc839b1c-f48c-4c57-a3fd-0be04bb57b26)**
-
 ## Target Release
 
 **December 31, 2026**

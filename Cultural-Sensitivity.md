@@ -26,7 +26,7 @@ If that's the case, we want to know.
 
 If you see something in The Remnant that misrepresents your culture, your folklore, or your traditions:
 
-**[Report a Cultural Concern](https://github.com/purplehaxttv-stream-org/the-remnant-public/issues/new?labels=cultural-concern&title=Cultural+Concern:+)**
+**[Report a Cultural Concern](https://github.com/purplehaxllc/the-remnant-public/issues/new?template=cultural-concern.yml)**
 
 Tell us:
 - What ghost or content is the concern about
