@@ -4,7 +4,7 @@ The Remnant draws from folklore traditions across the entire world. We take that
 
 ## Our Approach
 
-Every ghost in this game was researched with respect for the culture it comes from. We studied the folklore, the oral traditions, and the stories that real communities have told for generations. These aren't generic horror enemies with exotic names, they're cultural.
+Every ghost in this game was researched with respect for the culture it comes from. We studied the folklore, the oral traditions, and the stories that real communities have told for generations. These aren't generic horror enemies with exotic names. They're cultural.
 
 We follow these principles:
 
@@ -14,7 +14,9 @@ We follow these principles:
 
 **We research the source, not just the name.** Knowing what a ghost is called is not enough. We research where it comes from, what it means to the people who tell the story, and whether it's appropriate for us to use.
 
-**We prioritize folklore that communities share freely.** The stories in this game come from traditions that were meant to be told, oral histories, folk tales, widely published mythology, and cultural narratives that the communities themselves have brought into public discourse.
+**We prioritize folklore that communities share freely.** The stories in this game come from traditions that were meant to be told: oral histories, folk tales, widely published mythology, and cultural narratives that the communities themselves have brought into public discourse.
+
+**The roster grows, and we would rather leave a gap than fill it wrongly.** The ghosts here are a starting point, not a finished set. We add to them as the game develops. Where a tradition is closed, or where we cannot yet source an entity respectfully and rightfully, we leave it out for now rather than guess, and we work with members of those communities to include what they are willing to share.
 
 ## What We Got Wrong
 
@@ -36,7 +38,7 @@ Tell us:
 
 We will listen. We will research. And if we got it wrong, we will act, whether that means revising a portrayal, adding context, or removing content entirely.
 
-This isn't a PR statement. This is a commitment from the people building this game.
+This is our commitment, from the people building the game. Hold us to it.
 
 ---
 
